@@ -38,7 +38,7 @@ python = "^3.10"
 
 # Documentation Dependencies
 Sphinx = {version = ">=5,<9", optional = true}
-sphinx-rtd-theme = {version = ">=1,<4", optional = true}
+sphinx-rtd-theme = {version = ">=3.1.1,<4", optional = true}
 myst-parser = {version = ">=0.18,<4.1", optional = true}
 cryptography = ">=50.0.2"
 
