@@ -39,7 +39,7 @@ jobs:
           # Keep in sync with ci.yml's build_wheels job
           # xref https://github.com/docker/setup-qemu-action/issues/188
           image: tonistiigi/binfmt:qemu-v8.1.5
-      - uses: pypa/cibuildwheel@f9b966cfadf4109556cadc5bb39ddb72d0ce664e # v4.3.5
+      - uses: pypa/cibuildwheel@c00fd09edf27d24e38c7ca523f71e198115bee93 # v4.4.0
         env:
           CIBW_ARCHS_LINUX: armv7l
           CIBW_BUILD: cp313-manylinux_armv7l
